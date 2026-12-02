@@ -53,3 +53,4 @@
 | 10/11/2026 | Su mobile le parole lunghe vanno a capo dentro le celle | tabella che scorre di lato | si legge tutto senza scorrere |
 | 13/11/2026 | Cambiato il modello principale da qwen3:8b a gemma4:e4b | lasciare qwen3:8b | dopo i test gemma4 è risultato il locale più affidabile |
 | 14/11/2026 | Schema E/R in bianco e nero per il rapporto | versione light colorata | nel documento la versione colorata non si leggeva, ora è coerente con gli UML |
+| 02/12/2026 | Tolto il modello dagli attori del diagramma dei casi d'uso e aggiunte le tabelle utente-sistema | lasciare il modello come attore secondario | il modello sta dentro il sistema, lo chiama l'harness e l'operatore non ci parla mai; me l'ha fatto notare il docente nella correzione |
